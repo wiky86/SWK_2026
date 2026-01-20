@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>새우깡 2026 서울 탐방 플래너</title>
+    <link rel="icon" href="photo/pav.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="intro-section">
+        <h1 class="brand-title">SWK 2026</h1>
+        <span class="sub-copy">Seoul Snack Pass & Archive</span>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h2>PLACE<br>COLLECTOR</h2>
+                <p>
+                    2026년 한 해 동안<br>
+                    우리가 선택하고 방문할 명소를 정리한<br>
+                    연간 탐방 로드맵.
+                </p>
+            </div>
+
+            <div class="magazine-cover-wrapper">
+                <div class="magazine-cover" id="magazine-cover-btn">
+                    <div class="cover-top">
+                        <span class="vol-text">VOL.01</span>
+                        <span class="issue-date">2026 Edition</span>
+                    </div>
+                    <div class="cover-title">
+                        <h2><span class="year-label">2026</span><br>ROADMAP</h2>
+                        <img src="photo/덕수.png" alt="Signature Logo" class="cover-signature">
+                    </div>
+                    <span class="click-hint">Tap to Open</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <p>© 2026 Sewookkang Club. All rights reserved.</p>
+    </footer>
+
+    <!-- MODAL OVERLAY -->
+    <div class="modal-overlay" id="archive-modal">
+        <div class="modal-backdrop"></div>
+
+        <div class="modal-content">
+            <button class="close-modal-btn">✕</button>
+            <button class="nav-btn prev-btn">‹</button>
+            <button class="nav-btn next-btn">›</button>
+
+            <!-- Refined Timeline -->
+            <nav class="metro-timeline-nav">
+                <ul class="metro-line">
+                    <li class="station season-winter" data-index="0"><span class="stop"></span><span
+                            class="label">Jan</span></li>
+                    <li class="station season-winter" data-index="1"><span class="stop"></span><span
+                            class="label">Feb</span></li>
+                    <li class="station season-spring" data-index="2"><span class="stop"></span><span
+                            class="label">Mar</span></li>
+                    <li class="station season-spring" data-index="3"><span class="stop"></span><span
+                            class="label">Apr</span></li>
+                    <li class="station season-spring" data-index="4"><span class="stop"></span><span
+                            class="label">May</span></li>
+                    <li class="station season-summer" data-index="5"><span class="stop"></span><span
+                            class="label">Jun</span></li>
+                    <li class="station season-summer" data-index="6"><span class="stop"></span><span
+                            class="label">Jul</span></li>
+                    <li class="station season-summer" data-index="7"><span class="stop"></span><span
+                            class="label">Aug</span></li>
+                    <li class="station season-autumn" data-index="8"><span class="stop"></span><span
+                            class="label">Sep</span></li>
+                    <li class="station season-autumn" data-index="9"><span class="stop"></span><span
+                            class="label">Oct</span></li>
+                    <li class="station season-autumn" data-index="10"><span class="stop"></span><span
+                            class="label">Nov</span></li>
+                    <li class="station season-winter" data-index="11"><span class="stop"></span><span
+                            class="label">Dec</span></li>
+                </ul>
+            </nav>
+
+            <div class="carousel-container">
+                <div class="carousel-track">
+
+                    <!-- Month 1 -->
+                    <article class="month-card special-month slide" data-month="1">
+                        <div class="slide-visuals">
+                            <div class="place-image special-mood" style="background-image: url('photo/1월main.png');">
+                            </div>
+                            <div class="internal-map"
+                                style="background-image: url('photo/1월map.png'); background-size: cover; background-position: center;">
+                            </div>
+                        </div>
+                        <div class="slide-content">
+                            <div class="card-header">
+                                <div class="header-text">
+                                    <h3>January</h3>
+                                    <p class="summary">유비온 디지털교육센터</p>
+                                </div>
+                                <div class="stamp">JAN</div>
+                            </div>
+                            <p class="food-section-title">RESTAURANT</p>
+                            <div class="food-gallery">
+                                <div class="food-item" style="background-image: url('photo/1월1.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/1월2.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/1월3.png');"></div>
+                            </div>
+                            <div class="activity-description">
+                                <h4>Activity Note</h4>
+                                <p>2026년의 위대한 서막을 알리는 첫 만남! 유비온 디지털교육센터에 전원 집결하여 지난 2025년의 뜨거웠던 활동들을 하나하나 되짚어보는 의미 있는
+                                    시간을 가짐. 이어 앞으로 우리가 함께 만들어갈 2026년의 찬란한 여정을 위해 머리를 맞대고 창의적인 로드맵을 수립함. 모두의 열정과 설렘이
+                                    가득했던, 잊지 못할 시작의 순간!</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Month 2 -->
+                    <article class="month-card slide" data-month="2">
+                        <div class="slide-visuals">
+                            <div class="place-image" style="background-image: url('photo/2월main.png');"></div>
+                            <div class="internal-map"
+                                style="background-image: url('photo/2월map.png'); background-size: cover; background-position: center;">
+                            </div>
+                        </div>
+                        <div class="slide-content">
+                            <div class="card-header">
+                                <div class="header-text">
+                                    <h3>February</h3>
+                                    <p class="summary">용산 전쟁기념관</p>
+                                </div>
+                                <div class="stamp">FEB</div>
+                            </div>
+                            <p class="food-section-title">RESTAURANT</p>
+                            <div class="food-gallery">
+                                <div class="food-item" style="background-image: url('photo/2월1.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/2월2.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/2월3.png');"></div>
+                            </div>
+                            <div class="activity-description">
+                                <h4>Activity Note</h4>
+                                <p>아직 겨울의 끝자락인 2월, 따뜻한 실내에서 즐기는 고품격 역사 문화 탐방! 용산 전쟁기념관을 방문하여 우리나라의 역사를 깊이 있게 들여다보는 뜻깊은
+                                    관람을 진행할 예정. 관람 후에는 삼각지 골목골목에 숨겨진 힙한 맛집들을 찾아내어, 꽁꽁 언 몸과 마음을 사르르 녹이는 맛있는 미식 투어까지 완벽하게
+                                    준비됨.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Month 3 -->
+                    <article class="month-card slide" data-month="3">
+                        <div class="slide-visuals">
+                            <div class="place-image" style="background-image: url('photo/3월main.png');"></div>
+                            <div class="internal-map"
+                                style="background-image: url('photo/3월map.png'); background-size: cover; background-position: center;">
+                            </div>
+                        </div>
+                        <div class="slide-content">
+                            <div class="card-header">
+                                <div class="header-text">
+                                    <h3>March</h3>
+                                    <p class="summary">서대문 형무소</p>
+                                </div>
+                                <div class="stamp">MAR</div>
+                            </div>
+                            <p class="food-section-title">RESTAURANT</p>
+                            <div class="food-gallery">
+                                <div class="food-item" style="background-image: url('photo/3월1.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/3월2.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/3월3.png');"></div>
+                            </div>
+                            <div class="activity-description">
+                                <h4>Activity Note</h4>
+                                <p>서대문형무소에서 펼쳐지는 스릴 만점 시간 여행! 단순히 눈으로만 보는 관람은 거부한다! 역사의 현장을 배경으로 펼쳐지는 야외 방탈출 게임에 직접 도전하여
+                                    몰입감을 극대화할 계획. 긴장감 넘치는 미션을 하나씩 해결해 나가며, 가슴 뜨거운 역사 의식과 짜릿한 재미를 동시에 잡는 일석이조의 특별한 활동이 될
+                                    것임.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Month 4 -->
+                    <article class="month-card slide" data-month="4">
+                        <div class="slide-visuals">
+                            <div class="place-image" style="background-image: url('photo/4월main.png');"></div>
+                            <div class="internal-map"
+                                style="background-image: url('photo/4월map.png'); background-size: cover; background-position: center;">
+                            </div>
+                        </div>
+                        <div class="slide-content">
+                            <div class="card-header">
+                                <div class="header-text">
+                                    <h3>April</h3>
+                                    <p class="summary">국립현대미술관 / 정독도서관</p>
+                                </div>
+                                <div class="stamp">APR</div>
+                            </div>
+                            <p class="food-section-title">RESTAURANT</p>
+                            <div class="food-gallery">
+                                <div class="food-item" style="background-image: url('photo/4월1.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/4월2.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/4월3.png');"></div>
+                            </div>
+                            <div class="activity-description">
+                                <h4>Activity Note</h4>
+                                <p>벚꽃 잎 흩날리는 로맨틱한 4월, 우리만의 감성 충전 데이트! 국립현대미술관에서 수준 높은 예술 작품들을 감상하며 메마른 감수성을 채우고, 바로 옆
+                                    정독도서관의 환상적인 벚꽃 터널을 거닐며 인생 최고의 사진을 남길 예정. 예술의 향기와 봄꽃의 싱그러움이 어우러진, 눈과 마음이 모두 호강하는 완벽한
+                                    봄날을 만끽하기.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Month 5 -->
+                    <article class="month-card slide" data-month="5">
+                        <div class="slide-visuals">
+                            <div class="place-image" style="background-image: url('photo/5월main.jpg');"></div>
+                            <div class="internal-map"
+                                style="background-image: url('photo/5월map.png'); background-size: cover; background-position: center;">
+                            </div>
+                        </div>
+                        <div class="slide-content">
+                            <div class="card-header">
+                                <div class="header-text">
+                                    <h3>May</h3>
+                                    <p class="summary">서울식물원</p>
+                                </div>
+                                <div class="stamp">MAY</div>
+                            </div>
+                            <p class="food-section-title">RESTAURANT</p>
+                            <div class="food-gallery">
+                                <div class="food-item" style="background-image: url('photo/5월1.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/5월2.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/5월3.png');"></div>
+                            </div>
+                            <div class="activity-description">
+                                <h4>Activity Note</h4>
+                                <p>싱그러운 초록이 손짓하는 5월, 도심 속 힐링 파라다이스로의 초대! 서울식물원의 거대한 온실 속, 세계 각국의 다양한 식물들과 교감하며 지친 일상에
+                                    쉼표를 찍는 여유로운 피크닉을 즐김. 힐링 후에는 마곡 지구의 핫플레이스로 이동하여 트렌디한 맛집들을 섭렵, 미각까지 완벽하게 만족시키는 오감 만족
+                                    탐방을 예고함.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Month 6 -->
+                    <article class="month-card slide" data-month="6">
+                        <div class="slide-visuals">
+                            <div class="place-image" style="background-image: url('photo/6월main.png');"></div>
+                            <div class="internal-map"
+                                style="background-image: url('photo/6월map.png'); background-size: cover; background-position: center;">
+                            </div>
+                        </div>
+                        <div class="slide-content">
+                            <div class="card-header">
+                                <div class="header-text">
+                                    <h3>June</h3>
+                                    <p class="summary">현충원</p>
+                                </div>
+                                <div class="stamp">JUN</div>
+                            </div>
+                            <p class="food-section-title">RESTAURANT</p>
+                            <div class="food-gallery">
+                                <div class="food-item" style="background-image: url('photo/6월1.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/6월2.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/6월3.png');"></div>
+                            </div>
+                            <div class="activity-description">
+                                <h4>Activity Note</h4>
+                                <p>호국보훈의 달 6월, 감사와 존경의 마음을 담은 경건한 하루. 국립서울현충원을 방문하여 나라를 위해 헌신하신 순국선열들의 넋을 기리며 잠시 묵념의 시간을
+                                    가질 계획. 울창한 나무들 사이를 조용히 걸으며 차분한 분위기 속에서 오늘의 우리가 있음을 되새기고, 평화의 소중함을 다시금 깨닫는 의미 있는 발걸음이
+                                    될 것임.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Month 7 -->
+                    <article class="month-card special-month slide" data-month="7">
+                        <div class="slide-visuals">
+                            <div class="place-image special-mood" style="background-image: url('photo/7월main.png');">
+                            </div>
+                            <div class="internal-map"
+                                style="background-image: url('photo/7월map.png'); background-size: cover; background-position: center;">
+                            </div>
+                        </div>
+                        <div class="slide-content">
+                            <div class="card-header">
+                                <div class="header-text">
+                                    <h3>July</h3>
+                                    <p class="summary">유비온 디지털교육센터</p>
+                                </div>
+                                <div class="stamp">JUL</div>
+                            </div>
+                            <p class="food-section-title">RESTAURANT</p>
+                            <div class="food-gallery">
+                                <div class="food-item" style="background-image: url('photo/7월1.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/7월2.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/7월3.png');"></div>
+                            </div>
+                            <div class="activity-description">
+                                <h4>Activity Note</h4>
+                                <p>어느덧 1년의 반환점! 상반기의 추억을 즐겁게 갈무리하고, 더욱 신나는 하반기를 위한 작전 회의 돌입. 유비온 디지털교육센터에서 다시 뭉쳐 지난
+                                    6개월간의 에피소드를 나누며 웃음꽃을 피우고, 남은 2026년을 꽉 채울 기발하고 재미있는 아이디어들을 대방출하는 에너지 넘치는 시간을 가질 예정.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Month 8 -->
+                    <article class="month-card slide" data-month="8">
+                        <div class="slide-visuals">
+                            <div class="place-image" style="background-image: url('photo/8월main.png');"></div>
+                            <div class="internal-map"
+                                style="background-image: url('photo/8월map.png'); background-size: cover; background-position: center;">
+                            </div>
+                        </div>
+                        <div class="slide-content">
+                            <div class="card-header">
+                                <div class="header-text">
+                                    <h3>August</h3>
+                                    <p class="summary">국회박물관</p>
+                                </div>
+                                <div class="stamp">AUG</div>
+                            </div>
+                            <p class="food-section-title">RESTAURANT</p>
+                            <div class="food-gallery">
+                                <div class="food-item" style="background-image: url('photo/8월1.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/8월2.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/8월3.png');"></div>
+                            </div>
+                            <div class="activity-description">
+                                <h4>Activity Note</h4>
+                                <p>여의도의 지적인 매력을 탐하다! 대한민국 입법의 심장, 국회박물관과 도서관을 방문하여 평소 접하기 힘들었던 입법 과정과 역사를 체험하며 지적 호기심을
+                                    한껏 충전함. 탐방 후에는 국회 내 카페에서 시원한 커피 한 잔과 함께 탁 트인 한강 뷰를 바라보며 럭셔리한 휴식을 즐기는, 스마트하고 여유로운 하루를
+                                    보낼 계획.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Month 9 -->
+                    <article class="month-card slide" data-month="9">
+                        <div class="slide-visuals">
+                            <div class="place-image" style="background-image: url('photo/9월main.png');"></div>
+                            <div class="internal-map"
+                                style="background-image: url('photo/9월map.png'); background-size: cover; background-position: center;">
+                            </div>
+                        </div>
+                        <div class="slide-content">
+                            <div class="card-header">
+                                <div class="header-text">
+                                    <h3>September</h3>
+                                    <p class="summary">선유도공원</p>
+                                </div>
+                                <div class="stamp">SEP</div>
+                            </div>
+                            <p class="food-section-title">RESTAURANT</p>
+                            <div class="food-gallery">
+                                <div class="food-item" style="background-image: url('photo/9월1.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/9월2.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/9월3.png');"></div>
+                            </div>
+                            <div class="activity-description">
+                                <h4>Activity Note</h4>
+                                <p>선선한 가을 바람이 불어오는 9월, 감성 충만한 선유도 공원 산책! 과거 정수장 시설이 생태 공원으로 재탄생한 독특하고 신비로운 풍경을 감상하며 낭만적인
+                                    시간을 보냄. 산책으로 배가 출출해질 즈음, 당산역 인근의 숨은 맛집들을 찾아다니며 맛있는 음식으로 배를 든든하게 채우는, 몸과 마음이 모두 살찌는
+                                    완벽한 가을 나들이.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Month 10 -->
+                    <article class="month-card slide" data-month="10">
+                        <div class="slide-visuals">
+                            <div class="place-image" style="background-image: url('photo/10월main.jpg');"></div>
+                            <div class="internal-map"
+                                style="background-image: url('photo/10월map.png'); background-size: cover; background-position: center;">
+                            </div>
+                        </div>
+                        <div class="slide-content">
+                            <div class="card-header">
+                                <div class="header-text">
+                                    <h3>October</h3>
+                                    <p class="summary">이태원 해방촌</p>
+                                </div>
+                                <div class="stamp">OCT</div>
+                            </div>
+                            <p class="food-section-title">RESTAURANT</p>
+                            <div class="food-gallery">
+                                <div class="food-item" style="background-image: url('photo/10월1.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/10월2.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/10월3.png');"></div>
+                            </div>
+                            <div class="activity-description">
+                                <h4>Activity Note</h4>
+                                <p>10월에는 힙스터들의 성지, 해방촌과 경리단길 완전 정복에 나섬! 서울의 전경이 파노라마처럼 펼쳐지는 뷰 포인트에서 답답한 가슴이 뻥 뚫리는 시원한
+                                    경치를 감상함. 꼬불꼬불한 골목길 사이사이 숨겨진 보석 같은 카페와 소품샵들을 찾아다니며, 이국적이고 매력적인 도심 탐험을 즐기는 재미가 쏠쏠할 것임.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Month 11 -->
+                    <article class="month-card slide" data-month="11">
+                        <div class="slide-visuals">
+                            <div class="place-image" style="background-image: url('photo/11월main.png');"></div>
+                            <div class="internal-map"
+                                style="background-image: url('photo/11월map.png'); background-size: cover; background-position: center;">
+                            </div>
+                        </div>
+                        <div class="slide-content">
+                            <div class="card-header">
+                                <div class="header-text">
+                                    <h3>November</h3>
+                                    <p class="summary">용산공원</p>
+                                </div>
+                                <div class="stamp">NOV</div>
+                            </div>
+                            <p class="food-section-title">RESTAURANT</p>
+                            <div class="food-gallery">
+                                <div class="food-item" style="background-image: url('photo/11월1.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/11월2.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/11월3.png');"></div>
+                            </div>
+                            <div class="activity-description">
+                                <h4>Activity Note</h4>
+                                <p>늦가을의 깊은 정취를 만끽하러 용산공원 미군기지 반환 부지로 출발! 붉은 벽돌의 이국적인 건물들과 붉게 타오르는 단풍이 어우러져 마치 외국 여행을 온
+                                    듯한 영화 같은 풍경 속으로 들어감. 로맨틱한 분위기 속에서 어디서 찍어도 화보가 되는 포토 스팟들을 찾아다니며, 오래도록 기억될 우리만의 인생 사진을
+                                    남길 예정.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Month 12 -->
+                    <article class="month-card special-month slide" data-month="12">
+                        <div class="slide-visuals">
+                            <div class="place-image special-mood" style="background-image: url('photo/12월main.png');">
+                            </div>
+                            <div class="internal-map"
+                                style="background-image: url('photo/12월map.png'); background-size: cover; background-position: center;">
+                            </div>
+                        </div>
+                        <div class="slide-content">
+                            <div class="card-header">
+                                <div class="header-text">
+                                    <h3>December</h3>
+                                    <p class="summary">유비온 디지털교육센터</p>
+                                </div>
+                                <div class="stamp">DEC</div>
+                            </div>
+                            <p class="food-section-title">RESTAURANT</p>
+                            <div class="food-gallery">
+                                <div class="food-item" style="background-image: url('photo/12월1.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/12월2.png');"></div>
+                                <div class="food-item" style="background-image: url('photo/12월3.png');"></div>
+                            </div>
+                            <div class="activity-description">
+                                <h4>Activity Note</h4>
+                                <p>2026년의 화려한 피날레! 한 해 동안 동고동락하며 함께 웃고 즐겼던 모든 순간을 기념하는 성대한 송년 파티를 개최함. 맛있는 음식과 즐거운 대화가
+                                    오가는 가운데 서로에게 감사의 마음을 전하고 따뜻한 정을 나누며, 우리의 빛나는 1년을 아름답게, 그리고 가장 행복하게 마무리하는 감동의 밤을 약속함.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
